@@ -1,0 +1,12 @@
+João Silva;101;50;2;500,00
+Maria Souza;102;50;3;500,00
+Carlos Mendes;103;50;1;500,00
+Ana Pereira;201;75;4;750,00
+Bruno Castro;202;75;2;750,00
+Fernanda Lima;203;75;3;750,00
+Ricardo Alves;301;100;5;1000,00
+Patrícia Nogueira;302;100;4;1000,00
+Gustavo Santos;303;100;3;1000,00
+Luciana Martins;401;50;2;500,00
+Eduardo Ramos;402;75;3;750,00
+Sabrina Oliveira;403;100;4;1000,00
